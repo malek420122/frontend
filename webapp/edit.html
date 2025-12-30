@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modifier Personne</title>
+    <link rel="stylesheet" href="css/style1.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>✏️ Modifier une personne</h1>
+        
+        <form id="editForm">
+            <div class="form-group">
+                <label for="id">ID :</label>
+                <input type="text" id="id" readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="name">Nom :</label>
+                <input type="text" id="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="age">Âge :</label>
+                <input type="number" id="age" required min="0">
+            </div>
+            
+            <div class="btn-group">
+                <button type="submit" class="btn btn-primary">Modifier</button>
+                <a href="index.html" class="btn btn-secondary">Annuler</a>
+            </div>
+        </form>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/edit.js"></script>
+</body>
+</html>
